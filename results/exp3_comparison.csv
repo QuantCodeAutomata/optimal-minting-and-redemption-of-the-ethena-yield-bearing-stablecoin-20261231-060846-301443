@@ -1,0 +1,17 @@
+metric,paper,computed,relative_difference,verdict
+D*,-2,-2,0,reproduced
+N*,40200,40200,-1.809939705e-16,reproduced
+eigenvalue 1 of A,-14.13,-14.13133109,-9.420344903e-05,reproduced
+eigenvalue 2 of A,-2.00,-1.998496648,0.0007516757792,reproduced
+eigenvalue 3 of A,-2.5e-5,-2.498736804e-05,0.000505278296,reproduced
+slow time scale,4e4,40020.22135,0.0005055337312,reproduced
+sigma_N,706.93,706.9278491,-3.042549971e-06,reproduced
+sigma_D,0.0367,0.03673189749,0.0008691414436,reproduced
+sigma_Z,707.28,707.2782657,-2.452004361e-06,reproduced
+"Corr(N,D)",-0.962,-0.9622459005,-0.0002556138543,reproduced
+"Corr(D,Z)",-0.962,-0.962290797,-0.0003022837352,reproduced
+"Corr(N,Z)",0.9999991,0.9999990996,-4.15838627e-10,reproduced
+sigma_E,1.01,1.011532552,0.001517378479,reproduced
+"Corr(E,D)",0.36,0.3647348941,0.01315248365,reproduced
+sigma_N / sigma_E,7e2,698.8681161,-0.001616977062,reproduced
+beta sigma_N,0.035,0.03534639246,0.009896927329,reproduced

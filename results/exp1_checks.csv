@@ -1,0 +1,11 @@
+check,value,holds
+gamma_N,-14.11126246,True
+gamma_D,185.90267,True
+gamma_Z,14.11357403,True
+alpha_1,-0.007096291857,True
+max_abs_equation_residual,3.053113318e-16,
+max_relative_hjb_residual,1.312563051e-14,
+max_abs_diff_reduced_vs_joint_solver,1.09601217e-12,
+max_abs_diff_delta0_cascade_vs_joint_solver,1.572075803e-12,
+alpha_8_admissible_root,-0.008070281651,
+alpha_8_other_root,7662310.801,

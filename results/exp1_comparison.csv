@@ -1,0 +1,6 @@
+metric,paper,computed,relative_difference,verdict
+gamma_N,-14.11,-14.11126246,-8.947296545e-05,reproduced
+gamma_D,185.90,185.90267,1.436266204e-05,reproduced
+gamma_Z,14.11,14.11357403,0.0002532974971,reproduced
+gamma_0,2.67,2.672990703,0.001120113648,reproduced
+gamma_N + gamma_Z,0.002,0.002311564142,0.1557820708,reproduced

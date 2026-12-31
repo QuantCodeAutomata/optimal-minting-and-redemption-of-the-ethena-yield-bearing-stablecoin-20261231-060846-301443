@@ -1,0 +1,7 @@
+metric,paper,computed,relative_difference,verdict
+"mean of X_T/(S N_T), 100 replications",0.046,0.04633238407,0.007225740695,reproduced
+"std of X_T/(S N_T), 100 replications",0.008,0.008369745001,0.04621812518,reproduced
+share of positive X_T/(S N_T),1.00,1,0,reproduced
+crowded level m - beta N (time average),0.0055,0.00500165546,-0.0906080981,reproduced
+mu gamma_D,0.019,0.018590267,-0.02156489464,reproduced
+X_T/(S N_T) of the single sample path,0.045,0.05086279919,0.1302844265,partially reproduced

@@ -1,0 +1,12 @@
+metric,value
+basis_gap_controlled_vs_uncontrolled_max,0.00112893422
+basis_gap_controlled_vs_uncontrolled_mean,0.0004725258696
+basis_std_across_replications_at_T,0.009412179971
+time_average_basis,0.006856273721
+time_average_position,99.96689079
+sample_path_gap_closing_time,0.161
+median_gap_closing_time,0.13
+rms_tracking_error_second_half,1.00612829
+std_target_at_T,5.443496745
+mean_pnl_increasing_over_tenths_of_horizon,1
+sample_path_terminal_pnl,0.05086279919
